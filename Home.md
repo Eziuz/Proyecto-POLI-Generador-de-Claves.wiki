@@ -50,15 +50,6 @@ graph TB
 | [**📜 Scripts de Automatización**](./Scripts-de-Automatización) | Documentación de scripts de release y build | Básico
 
 
-### 🔧 Operación y Mantenimiento
-
-| Página | Descripción | Utilidad
-|-----|-----|-----
-| [**🚨 Troubleshooting**](./Troubleshooting) | Solución de problemas comunes | Alta
-| [**✨ Mejores Prácticas**](./Mejores-Prácticas) | Recomendaciones de seguridad y optimización | Alta
-| [**📊 Monitoreo y Logs**](./Monitoreo-y-Logs) | Cómo monitorear el pipeline y analizar logs | Media
-
-
 ## 🚀 Inicio Rápido
 
 ### Para Usuarios (Solo usar la aplicación)
