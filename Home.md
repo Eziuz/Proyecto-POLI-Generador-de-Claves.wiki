@@ -122,13 +122,6 @@ Al completar este laboratorio, habrás aprendido:
 
 ## 🆘 ¿Necesitas Ayuda?
 
-### 📞 Soporte Rápido
-
-- 🐛 **Issues**: [Reportar problema](https://github.com/Eziuz/Proyecto-POLI-Generador-de-Claves/issues)
-- 💬 **Discusiones**: [GitHub Discussions](https://github.com/Eziuz/Proyecto-POLI-Generador-de-Claves/discussions)
-- 📚 **Documentación**: Esta wiki
-
-
 ### 🔗 Enlaces Útiles
 
 - 🏠 **Repositorio**: [GitHub](https://github.com/Eziuz/Proyecto-POLI-Generador-de-Claves)
