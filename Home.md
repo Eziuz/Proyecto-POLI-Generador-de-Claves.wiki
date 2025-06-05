@@ -91,7 +91,7 @@ open http://localhost:3000
 ### 🛠️ Stack Tecnológico
 
 | Categoría | Tecnologías
-|-----|-----|-----
+|-----|-----
 | **Frontend** | Next.js 14, TypeScript, Tailwind CSS, shadcn/ui
 | **DevOps** | Jenkins, Docker, Docker Hub
 | **Herramientas** | Yarn 4, ESLint, Prettier
