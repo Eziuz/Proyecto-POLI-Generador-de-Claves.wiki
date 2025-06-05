@@ -124,14 +124,14 @@ Al completar este laboratorio, habrás aprendido:
 
 ### 📞 Soporte Rápido
 
-- 🐛 **Issues**: [Reportar problema](https://github.com/dennismorato/generador-claves/issues)
-- 💬 **Discusiones**: [GitHub Discussions](https://github.com/dennismorato/generador-claves/discussions)
+- 🐛 **Issues**: [Reportar problema](https://github.com/Eziuz/Proyecto-POLI-Generador-de-Claves/issues)
+- 💬 **Discusiones**: [GitHub Discussions](https://github.com/Eziuz/Proyecto-POLI-Generador-de-Claves/discussions)
 - 📚 **Documentación**: Esta wiki
 
 
 ### 🔗 Enlaces Útiles
 
-- 🏠 **Repositorio**: [GitHub](https://github.com/dennismorato/generador-claves)
+- 🏠 **Repositorio**: [GitHub](https://github.com/Eziuz/Proyecto-POLI-Generador-de-Claves)
 - 🐳 **Docker Hub**: [dennismorato/generador-claves](https://hub.docker.com/r/dennismorato/generador-claves)
 - 📖 **Jenkins Docs**: [jenkins.io](https://www.jenkins.io/doc/)
 - 🐋 **Docker Docs**: [docs.docker.com](https://docs.docker.com/)
