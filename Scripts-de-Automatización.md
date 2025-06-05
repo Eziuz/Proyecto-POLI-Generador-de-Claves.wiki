@@ -235,19 +235,15 @@ log "Nueva versión: $NEW_VERSION"
 
 **Lógica de Versionado Semántico:**
 
-```mermaid
-Diagram.download-icon {
-            cursor: pointer;
-            transform-origin: center;
-        }
-        .download-icon .arrow-part {
-            transition: transform 0.35s cubic-bezier(0.35, 0.2, 0.14, 0.95);
-             transform-origin: center;
-        }
-        button:has(.download-icon):hover .download-icon .arrow-part, button:has(.download-icon):focus-visible .download-icon .arrow-part {
-          transform: translateY(-1.5px);
-        }
-        #mermaid-diagram-rsdh{font-family:var(--font-geist-sans);font-size:12px;fill:#000000;}#mermaid-diagram-rsdh .error-icon{fill:#552222;}#mermaid-diagram-rsdh .error-text{fill:#552222;stroke:#552222;}#mermaid-diagram-rsdh .edge-thickness-normal{stroke-width:1px;}#mermaid-diagram-rsdh .edge-thickness-thick{stroke-width:3.5px;}#mermaid-diagram-rsdh .edge-pattern-solid{stroke-dasharray:0;}#mermaid-diagram-rsdh .edge-thickness-invisible{stroke-width:0;fill:none;}#mermaid-diagram-rsdh .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-diagram-rsdh .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-diagram-rsdh .marker{fill:#666;stroke:#666;}#mermaid-diagram-rsdh .marker.cross{stroke:#666;}#mermaid-diagram-rsdh svg{font-family:var(--font-geist-sans);font-size:12px;}#mermaid-diagram-rsdh p{margin:0;}#mermaid-diagram-rsdh .label{font-family:var(--font-geist-sans);color:#000000;}#mermaid-diagram-rsdh .cluster-label text{fill:#333;}#mermaid-diagram-rsdh .cluster-label span{color:#333;}#mermaid-diagram-rsdh .cluster-label span p{background-color:transparent;}#mermaid-diagram-rsdh .label text,#mermaid-diagram-rsdh span{fill:#000000;color:#000000;}#mermaid-diagram-rsdh .node rect,#mermaid-diagram-rsdh .node circle,#mermaid-diagram-rsdh .node ellipse,#mermaid-diagram-rsdh .node polygon,#mermaid-diagram-rsdh .node path{fill:#eee;stroke:#999;stroke-width:1px;}#mermaid-diagram-rsdh .rough-node .label text,#mermaid-diagram-rsdh .node .label text{text-anchor:middle;}#mermaid-diagram-rsdh .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mermaid-diagram-rsdh .node .label{text-align:center;}#mermaid-diagram-rsdh .node.clickable{cursor:pointer;}#mermaid-diagram-rsdh .arrowheadPath{fill:#333333;}#mermaid-diagram-rsdh .edgePath .path{stroke:#666;stroke-width:2.0px;}#mermaid-diagram-rsdh .flowchart-link{stroke:#666;fill:none;}#mermaid-diagram-rsdh .edgeLabel{background-color:white;text-align:center;}#mermaid-diagram-rsdh .edgeLabel p{background-color:white;}#mermaid-diagram-rsdh .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#mermaid-diagram-rsdh .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mermaid-diagram-rsdh .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#mermaid-diagram-rsdh .cluster text{fill:#333;}#mermaid-diagram-rsdh .cluster span{color:#333;}#mermaid-diagram-rsdh div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:var(--font-geist-sans);font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#mermaid-diagram-rsdh .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#mermaid-diagram-rsdh .flowchart-link{stroke:hsl(var(--gray-400));stroke-width:1px;}#mermaid-diagram-rsdh .marker,#mermaid-diagram-rsdh marker,#mermaid-diagram-rsdh marker *{fill:hsl(var(--gray-400))!important;stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rsdh .label,#mermaid-diagram-rsdh text,#mermaid-diagram-rsdh text>tspan{fill:hsl(var(--black))!important;color:hsl(var(--black))!important;}#mermaid-diagram-rsdh .background,#mermaid-diagram-rsdh rect.relationshipLabelBox{fill:hsl(var(--white))!important;}#mermaid-diagram-rsdh .entityBox,#mermaid-diagram-rsdh .attributeBoxEven{fill:hsl(var(--gray-150))!important;}#mermaid-diagram-rsdh .attributeBoxOdd{fill:hsl(var(--white))!important;}#mermaid-diagram-rsdh .label-container,#mermaid-diagram-rsdh rect.actor{fill:hsl(var(--white))!important;stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rsdh line{stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rsdh :root{--mermaid-font-family:var(--font-geist-sans);}majorminorpatchLeer versión actualTipo de bump?Incrementar MAJOR, resetearMINOR y PATCHIncrementar MINOR, resetearPATCHIncrementar PATCHNueva versión
+```plaintext
+Versión actual (1.2.3)
+         ↓
+    ¿Tipo de bump?
+    ┌─────┬─────┬─────┐
+    │major│minor│patch│
+    └─────┴─────┴─────┘
+      ↓     ↓     ↓
+    2.0.0  1.3.0  1.2.4
 ```
 
 | Tipo | Ejemplo | Resultado | Uso
@@ -307,19 +303,8 @@ git push origin "v$NEW_VERSION"
 
 ### Flujo de Trabajo Recomendado
 
-```mermaid
-Diagram.download-icon {
-            cursor: pointer;
-            transform-origin: center;
-        }
-        .download-icon .arrow-part {
-            transition: transform 0.35s cubic-bezier(0.35, 0.2, 0.14, 0.95);
-             transform-origin: center;
-        }
-        button:has(.download-icon):hover .download-icon .arrow-part, button:has(.download-icon):focus-visible .download-icon .arrow-part {
-          transform: translateY(-1.5px);
-        }
-        #mermaid-diagram-rshu{font-family:var(--font-geist-sans);font-size:12px;fill:#000000;}#mermaid-diagram-rshu .error-icon{fill:#552222;}#mermaid-diagram-rshu .error-text{fill:#552222;stroke:#552222;}#mermaid-diagram-rshu .edge-thickness-normal{stroke-width:1px;}#mermaid-diagram-rshu .edge-thickness-thick{stroke-width:3.5px;}#mermaid-diagram-rshu .edge-pattern-solid{stroke-dasharray:0;}#mermaid-diagram-rshu .edge-thickness-invisible{stroke-width:0;fill:none;}#mermaid-diagram-rshu .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-diagram-rshu .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-diagram-rshu .marker{fill:#666;stroke:#666;}#mermaid-diagram-rshu .marker.cross{stroke:#666;}#mermaid-diagram-rshu svg{font-family:var(--font-geist-sans);font-size:12px;}#mermaid-diagram-rshu p{margin:0;}#mermaid-diagram-rshu .label{font-family:var(--font-geist-sans);color:#000000;}#mermaid-diagram-rshu .cluster-label text{fill:#333;}#mermaid-diagram-rshu .cluster-label span{color:#333;}#mermaid-diagram-rshu .cluster-label span p{background-color:transparent;}#mermaid-diagram-rshu .label text,#mermaid-diagram-rshu span{fill:#000000;color:#000000;}#mermaid-diagram-rshu .node rect,#mermaid-diagram-rshu .node circle,#mermaid-diagram-rshu .node ellipse,#mermaid-diagram-rshu .node polygon,#mermaid-diagram-rshu .node path{fill:#eee;stroke:#999;stroke-width:1px;}#mermaid-diagram-rshu .rough-node .label text,#mermaid-diagram-rshu .node .label text{text-anchor:middle;}#mermaid-diagram-rshu .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mermaid-diagram-rshu .node .label{text-align:center;}#mermaid-diagram-rshu .node.clickable{cursor:pointer;}#mermaid-diagram-rshu .arrowheadPath{fill:#333333;}#mermaid-diagram-rshu .edgePath .path{stroke:#666;stroke-width:2.0px;}#mermaid-diagram-rshu .flowchart-link{stroke:#666;fill:none;}#mermaid-diagram-rshu .edgeLabel{background-color:white;text-align:center;}#mermaid-diagram-rshu .edgeLabel p{background-color:white;}#mermaid-diagram-rshu .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#mermaid-diagram-rshu .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mermaid-diagram-rshu .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#mermaid-diagram-rshu .cluster text{fill:#333;}#mermaid-diagram-rshu .cluster span{color:#333;}#mermaid-diagram-rshu div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:var(--font-geist-sans);font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#mermaid-diagram-rshu .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#mermaid-diagram-rshu .flowchart-link{stroke:hsl(var(--gray-400));stroke-width:1px;}#mermaid-diagram-rshu .marker,#mermaid-diagram-rshu marker,#mermaid-diagram-rshu marker *{fill:hsl(var(--gray-400))!important;stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rshu .label,#mermaid-diagram-rshu text,#mermaid-diagram-rshu text>tspan{fill:hsl(var(--black))!important;color:hsl(var(--black))!important;}#mermaid-diagram-rshu .background,#mermaid-diagram-rshu rect.relationshipLabelBox{fill:hsl(var(--white))!important;}#mermaid-diagram-rshu .entityBox,#mermaid-diagram-rshu .attributeBoxEven{fill:hsl(var(--gray-150))!important;}#mermaid-diagram-rshu .attributeBoxOdd{fill:hsl(var(--white))!important;}#mermaid-diagram-rshu .label-container,#mermaid-diagram-rshu rect.actor{fill:hsl(var(--white))!important;stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rshu line{stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rshu :root{--mermaid-font-family:var(--font-geist-sans);}DesarrolloCommitsPull RequestMerge a main./scripts/release.shJenkins BuildDocker Image
+```plaintext
+Desarrollo → Commits → Pull Request → Merge a main → ./scripts/release.sh → Jenkins Build → Docker Image
 ```
 
 ### Integración con Jenkins
