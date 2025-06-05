@@ -158,19 +158,17 @@ RUN yarn install --immutable
 3. Al separar `package.json` y `yarn.lock`, las dependencias solo se reinstalan cuando estos archivos cambian
 
 
-```mermaid
-Diagram.download-icon {
-            cursor: pointer;
-            transform-origin: center;
-        }
-        .download-icon .arrow-part {
-            transition: transform 0.35s cubic-bezier(0.35, 0.2, 0.14, 0.95);
-             transform-origin: center;
-        }
-        button:has(.download-icon):hover .download-icon .arrow-part, button:has(.download-icon):focus-visible .download-icon .arrow-part {
-          transform: translateY(-1.5px);
-        }
-        #mermaid-diagram-rrgd{font-family:var(--font-geist-sans);font-size:12px;fill:#000000;}#mermaid-diagram-rrgd .error-icon{fill:#552222;}#mermaid-diagram-rrgd .error-text{fill:#552222;stroke:#552222;}#mermaid-diagram-rrgd .edge-thickness-normal{stroke-width:1px;}#mermaid-diagram-rrgd .edge-thickness-thick{stroke-width:3.5px;}#mermaid-diagram-rrgd .edge-pattern-solid{stroke-dasharray:0;}#mermaid-diagram-rrgd .edge-thickness-invisible{stroke-width:0;fill:none;}#mermaid-diagram-rrgd .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-diagram-rrgd .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-diagram-rrgd .marker{fill:#666;stroke:#666;}#mermaid-diagram-rrgd .marker.cross{stroke:#666;}#mermaid-diagram-rrgd svg{font-family:var(--font-geist-sans);font-size:12px;}#mermaid-diagram-rrgd p{margin:0;}#mermaid-diagram-rrgd .label{font-family:var(--font-geist-sans);color:#000000;}#mermaid-diagram-rrgd .cluster-label text{fill:#333;}#mermaid-diagram-rrgd .cluster-label span{color:#333;}#mermaid-diagram-rrgd .cluster-label span p{background-color:transparent;}#mermaid-diagram-rrgd .label text,#mermaid-diagram-rrgd span{fill:#000000;color:#000000;}#mermaid-diagram-rrgd .node rect,#mermaid-diagram-rrgd .node circle,#mermaid-diagram-rrgd .node ellipse,#mermaid-diagram-rrgd .node polygon,#mermaid-diagram-rrgd .node path{fill:#eee;stroke:#999;stroke-width:1px;}#mermaid-diagram-rrgd .rough-node .label text,#mermaid-diagram-rrgd .node .label text{text-anchor:middle;}#mermaid-diagram-rrgd .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mermaid-diagram-rrgd .node .label{text-align:center;}#mermaid-diagram-rrgd .node.clickable{cursor:pointer;}#mermaid-diagram-rrgd .arrowheadPath{fill:#333333;}#mermaid-diagram-rrgd .edgePath .path{stroke:#666;stroke-width:2.0px;}#mermaid-diagram-rrgd .flowchart-link{stroke:#666;fill:none;}#mermaid-diagram-rrgd .edgeLabel{background-color:white;text-align:center;}#mermaid-diagram-rrgd .edgeLabel p{background-color:white;}#mermaid-diagram-rrgd .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#mermaid-diagram-rrgd .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mermaid-diagram-rrgd .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#mermaid-diagram-rrgd .cluster text{fill:#333;}#mermaid-diagram-rrgd .cluster span{color:#333;}#mermaid-diagram-rrgd div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:var(--font-geist-sans);font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#mermaid-diagram-rrgd .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#mermaid-diagram-rrgd .flowchart-link{stroke:hsl(var(--gray-400));stroke-width:1px;}#mermaid-diagram-rrgd .marker,#mermaid-diagram-rrgd marker,#mermaid-diagram-rrgd marker *{fill:hsl(var(--gray-400))!important;stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rrgd .label,#mermaid-diagram-rrgd text,#mermaid-diagram-rrgd text>tspan{fill:hsl(var(--black))!important;color:hsl(var(--black))!important;}#mermaid-diagram-rrgd .background,#mermaid-diagram-rrgd rect.relationshipLabelBox{fill:hsl(var(--white))!important;}#mermaid-diagram-rrgd .entityBox,#mermaid-diagram-rrgd .attributeBoxEven{fill:hsl(var(--gray-150))!important;}#mermaid-diagram-rrgd .attributeBoxOdd{fill:hsl(var(--white))!important;}#mermaid-diagram-rrgd .label-container,#mermaid-diagram-rrgd rect.actor{fill:hsl(var(--white))!important;stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rrgd line{stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rrgd :root{--mermaid-font-family:var(--font-geist-sans);}NoSíCopiar package.json/yarn.lock¿Cambiaron?Usar cache de dependenciasReinstalar dependenciasContinuar build
+```plaintext
+Copiar package.json/yarn.lock
+         ↓
+    ¿Cambiaron?
+    ┌─────┬─────┐
+    │ No  │ Sí  │
+    └─────┴─────┘
+      ↓     ↓
+   Cache  Reinstalar
+      ↓     ↓
+   Continuar build
 ```
 
 ---
@@ -293,19 +291,14 @@ CMD ["node", "server.js"]
 
 ### 1. 📦 Estrategia de Capas
 
-```mermaid
-Diagram.download-icon {
-            cursor: pointer;
-            transform-origin: center;
-        }
-        .download-icon .arrow-part {
-            transition: transform 0.35s cubic-bezier(0.35, 0.2, 0.14, 0.95);
-             transform-origin: center;
-        }
-        button:has(.download-icon):hover .download-icon .arrow-part, button:has(.download-icon):focus-visible .download-icon .arrow-part {
-          transform: translateY(-1.5px);
-        }
-        #mermaid-diagram-rrpg{font-family:var(--font-geist-sans);font-size:12px;fill:#000000;}#mermaid-diagram-rrpg .error-icon{fill:#552222;}#mermaid-diagram-rrpg .error-text{fill:#552222;stroke:#552222;}#mermaid-diagram-rrpg .edge-thickness-normal{stroke-width:1px;}#mermaid-diagram-rrpg .edge-thickness-thick{stroke-width:3.5px;}#mermaid-diagram-rrpg .edge-pattern-solid{stroke-dasharray:0;}#mermaid-diagram-rrpg .edge-thickness-invisible{stroke-width:0;fill:none;}#mermaid-diagram-rrpg .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-diagram-rrpg .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-diagram-rrpg .marker{fill:#666;stroke:#666;}#mermaid-diagram-rrpg .marker.cross{stroke:#666;}#mermaid-diagram-rrpg svg{font-family:var(--font-geist-sans);font-size:12px;}#mermaid-diagram-rrpg p{margin:0;}#mermaid-diagram-rrpg .label{font-family:var(--font-geist-sans);color:#000000;}#mermaid-diagram-rrpg .cluster-label text{fill:#333;}#mermaid-diagram-rrpg .cluster-label span{color:#333;}#mermaid-diagram-rrpg .cluster-label span p{background-color:transparent;}#mermaid-diagram-rrpg .label text,#mermaid-diagram-rrpg span{fill:#000000;color:#000000;}#mermaid-diagram-rrpg .node rect,#mermaid-diagram-rrpg .node circle,#mermaid-diagram-rrpg .node ellipse,#mermaid-diagram-rrpg .node polygon,#mermaid-diagram-rrpg .node path{fill:#eee;stroke:#999;stroke-width:1px;}#mermaid-diagram-rrpg .rough-node .label text,#mermaid-diagram-rrpg .node .label text{text-anchor:middle;}#mermaid-diagram-rrpg .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mermaid-diagram-rrpg .node .label{text-align:center;}#mermaid-diagram-rrpg .node.clickable{cursor:pointer;}#mermaid-diagram-rrpg .arrowheadPath{fill:#333333;}#mermaid-diagram-rrpg .edgePath .path{stroke:#666;stroke-width:2.0px;}#mermaid-diagram-rrpg .flowchart-link{stroke:#666;fill:none;}#mermaid-diagram-rrpg .edgeLabel{background-color:white;text-align:center;}#mermaid-diagram-rrpg .edgeLabel p{background-color:white;}#mermaid-diagram-rrpg .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#mermaid-diagram-rrpg .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mermaid-diagram-rrpg .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#mermaid-diagram-rrpg .cluster text{fill:#333;}#mermaid-diagram-rrpg .cluster span{color:#333;}#mermaid-diagram-rrpg div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:var(--font-geist-sans);font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#mermaid-diagram-rrpg .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#mermaid-diagram-rrpg .flowchart-link{stroke:hsl(var(--gray-400));stroke-width:1px;}#mermaid-diagram-rrpg .marker,#mermaid-diagram-rrpg marker,#mermaid-diagram-rrpg marker *{fill:hsl(var(--gray-400))!important;stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rrpg .label,#mermaid-diagram-rrpg text,#mermaid-diagram-rrpg text>tspan{fill:hsl(var(--black))!important;color:hsl(var(--black))!important;}#mermaid-diagram-rrpg .background,#mermaid-diagram-rrpg rect.relationshipLabelBox{fill:hsl(var(--white))!important;}#mermaid-diagram-rrpg .entityBox,#mermaid-diagram-rrpg .attributeBoxEven{fill:hsl(var(--gray-150))!important;}#mermaid-diagram-rrpg .attributeBoxOdd{fill:hsl(var(--white))!important;}#mermaid-diagram-rrpg .label-container,#mermaid-diagram-rrpg rect.actor{fill:hsl(var(--white))!important;stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rrpg line{stroke:hsl(var(--gray-400))!important;}#mermaid-diagram-rrpg :root{--mermaid-font-family:var(--font-geist-sans);}Base: Alpine + Node.jsDeps: Solo dependenciasBuilder: Código + BuildRunner: Solo artefactos
+```plaintext
+Base: Alpine + Node.js
+         ↓
+Deps: Solo dependencias
+         ↓
+Builder: Código + Build
+         ↓
+Runner: Solo artefactos
 ```
 
 **Beneficios:**
