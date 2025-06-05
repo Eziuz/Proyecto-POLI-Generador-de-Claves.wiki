@@ -76,7 +76,7 @@ open http://localhost:3000
 1. **📋 [Instalar Jenkins](./Instalación-de-Jenkins)** - Configurar el servidor CI/CD
 2. **🔐 [Configurar Credenciales](./Configuración-de-Credenciales)** - Obtener tokens necesarios
 3. **⚙️ [Crear Pipeline](./Creación-del-Pipeline)** - Configurar el job de build
-4. **🚀 Ejecutar primer build** - Probar el pipeline completo
+4. **🚀 [Ejecutar primer build](./Ejecutar primer build)** - Probar el pipeline completo
 
 
 ## 📊 Información del Proyecto
