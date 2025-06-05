@@ -166,7 +166,7 @@ RUN jenkins-plugin-cli --plugins "blueocean docker-workflow json-path-api"
 ```
 
 | Plugin | Propósito
-|-----|-----|-----
+|-----|-----
 | `blueocean` | 🎨 Interfaz moderna y visual para pipelines
 | `docker-workflow` | 🐳 Soporte para Docker en pipelines
 | `json-path-api` | 📊 Procesamiento de JSON en pipelines
